@@ -1,6 +1,6 @@
 ---
-title: "RMarkdown. Analisi riproducibili, presentazioni, report"
-subtitle: "Corso ARCA"
+title: "RMarkdown: Reproducible Analysis, Presentations, Reports and More in a Single Elegant File"
+subtitle: "ARCA Course"
 author: "Ambra Perugini"
 include-in-header: assets/header.html
 format: 
@@ -16,73 +16,72 @@ editor: source
 ---
 
 
-## Orario Lezioni e Aula
+## Time and Room
 
 | Date       | Orario        | Aula   |
 |------------|---------------|--------|
-| 16/03/2026 | 9:00 - 13:00  | ARCA   |
-| 17/03/2026 | 9:00 - 13:00  | ARCA   |
-| 18/03/2026 | 9:00 - 13:00  | ARCA   |
-| 19/03/2026 | 9:00 - 13:00  | ARCA   |
-| 20/03/2026 | 9:00 - 13:00  | ARCA   |
+| 23/11/2026 | 9:00 - 13:00  | ARCA   |
+| 25/11/2026 | 13:00 - 17:00  | ARCA   |
+| 27/11/2026 | 13:00 - 17:00  | ARCA   |
+| 01/12/2026 | 13:00 - 17:00  | ARCA   |
+| 03/12/2026 | 13:00 - 17:00  | ARCA   |
 
-### Prima di iniziare il corso
+### Before starting the course
 
-Fondamentale:
+**Essential:**
 
-1.  Aver installato R e RStudio [pagina per il download](https://posit.co/download/rstudio-desktop/){target="_blank"}
-2. Aver creato un account github; non serve l'account per accedere ai materiali ma serve per tenere le vostre versioni dei materiali remote aggiornate in comodità. E' anche dove caricherete le vostre creazioni ;) 
-3. Installa git [da qui](https://git-scm.com/install/)
+1. Have R and RStudio installed [download page](https://posit.co/download/rstudio-desktop/){target="_blank"}
+2. Have a GitHub account. You don't need an account to access the materials, but you do need one to conveniently keep your local versions of the materials up to date with the remote repository. It's also where you'll upload your own creations ;)
+3. Install Git [from here](https://git-scm.com/install/)
 
-Comandi base di git:
+**Basic Git commands:**
 
-- git clone HTTPS (per scaricare sul computer una repository da github)
+- `git clone HTTPS` (downloads a repository from GitHub to your computer)
 
-- git status (per controllare se il locale è up to date)
+- `git status` (checks the status of your local repository)
 
-- git add . (aggiunge tutti i nuovi cambiamenti)
+- `git add .` (stages all new changes)
 
-- git commit -m"il_mio_commento" (inserire commento)
+- `git commit -m "my_comment"` (adds a commit message)
 
-- git push (manda tutto in orbita)
+- `git push` (sends everything into orbit)
 
-- git pull (scaricare cose da github se la vostra cartella locale non è aggiornata)
-
+- `git pull` (downloads updates from GitHub if your local folder is not up to date)
 
 ### Slides:
 
--   [01 - Introduction](Slides/01_Introduzione.html)
+- [01 - Introduction](Slides/01_Introduzione.html)
 
--   [02 - Reports in HTML](Slides/02_Reports_HTML.html)
+- [02 - Reports in HTML](Slides/02_Reports_HTML.html)
 
--   [03 - Presentazioni](Slides/03_Presentazioni.html)
+- [03 - Presentations](Slides/03_Presentazioni.html)
 
--   [04 - PDF](Slides/04_PDF.html)
+- [04 - PDF](Slides/04_PDF.html)
 
-### Link utili
+### Useful links
 
--   R Markdown [**sito**](https://rmarkdown.rstudio.com){target="_blank"}
+- R Markdown [**website**](https://rmarkdown.rstudio.com){target="_blank"}
 
--   Quarto [**sito**](https://quarto.org/docs/get-started/hello/rstudio.html){target="_blank"}
+- Quarto [**website**](https://quarto.org/docs/get-started/hello/rstudio.html){target="_blank"}
 
-Document types:
+**Document formats:**
 
--   HTML in Quarto [**sito**](https://quarto.org/docs/output-formats/html-basics.html){target="_blank"}
+- HTML in Quarto [**website**](https://quarto.org/docs/output-formats/html-basics.html){target="_blank"}
 
--   PDF in Quarto [**sito**](https://quarto.org/docs/output-formats/pdf-basics.html){target="_blank"}
+- PDF in Quarto [**website**](https://quarto.org/docs/output-formats/pdf-basics.html){target="_blank"}
 
--   Word in Quarto [**sito**](https://quarto.org/docs/output-formats/ms-word.html){target="_blank"}
+- Word in Quarto [**website**](https://quarto.org/docs/output-formats/ms-word.html){target="_blank"}
 
-Presentazioni ([overview](https://quarto.org/docs/presentations/){target="_blank"}):
+**Presentations** ([overview](https://quarto.org/docs/presentations/){target="_blank"}):
 
--   Revealjs in Quarto [**sito**](https://quarto.org/docs/presentations/revealjs/){target="_blank"}
+- Reveal.js in Quarto [**website**](https://quarto.org/docs/presentations/revealjs/){target="_blank"}
 
--   Powerpoint in Quarto[**sito**](https://quarto.org/docs/presentations/powerpoint.html){target="_blank"}
+- PowerPoint in Quarto [**website**](https://quarto.org/docs/presentations/powerpoint.html){target="_blank"}
 
--   PDF in Quarto[**sito**](https://quarto.org/docs/presentations/beamer.html){target="_blank"}
+- PDF in Quarto [**website**](https://quarto.org/docs/presentations/beamer.html){target="_blank"}
 
 ------------------------------------------------------------------------
 
 ::: {style="font-size:11px;"}
-GitHub repository associated to the present course website: [https://github.com/ambraperugini/Quarto_ARCA](https://github.com/ambraperugini/Quarto_ARCA){target="_blank"}
+GitHub repository associated with this course website: [https://github.com/ambraperugini/Quarto_ARCA](https://github.com/ambraperugini/Quarto_ARCA){target="_blank"}
 :::
