@@ -1,5 +1,5 @@
 ---
-title: "Reports riproducibili in HTML"
+title: "Reproducible HTML reports"
 author: "Ambra Perugini"
 format:
   revealjs:
@@ -69,7 +69,7 @@ embed-resources: true
 
 ![](figures/html.png){fig-align="center"}
 
-## Parametri YAML {.smaller}
+## YAML Parameters {.smaller}
 
 ::: columns
 ::: {.column width="50%"}
@@ -81,21 +81,21 @@ embed-resources: true
 
 -   number-sections: true
 
--   embed-resources: true (per essere un html autonomo fuori dalla cartella)
+-   embed-resources: true (to have an automomous file outside of the folder)
 
--   execute: e si possono specificare per tutti i chunk dei settings di default
+-   execute: you can specify defoult cunck settings 
 
--   cache: ture (salva gli output dei chunk in un file per compilare più velocemente)
+-   cache: ture (saves chunks output to compile faster)
 
--   results: hide (nasconde l'output di un chunk, può essere settato anche a 'markup' per farli vedere in maniera ordinata)
+-   results: hide 
 
--   echo: false (di default non fa vedere il codice dei chunk)
+-   echo: false (it does not show the chunk code)
 
--   code-fold: true (per far vedere il codice cliccando su code)
+-   code-fold: true (nice pop up window with code)
 :::
 
 ::: {.column width="50%"}
-es:
+i.e.:
 
 ```{yaml}
 #| echo: true
@@ -119,7 +119,7 @@ execute:
 
 ## Chunks
 
-Esempi in chunk r
+Example of an r chunk:
 
 \`\`\`{r}
 
@@ -127,37 +127,37 @@ Esempi in chunk r
 
 #\| echo: false
 
-#\| label: fig-nome_figura
+#\| label: fig-name_figure
 
 #\| fig-width: 8
 
 #\| fig-height: 4
 
-#\| fig-cap: Caption della vostra figura.
+#\| fig-cap: Caption of you figure.
 
 \`\`\`
 
-## Colonne {.scrollable}
+## Columns {.scrollable}
 
 ::: columns
 ::: {.column width="50%"}
-Contenuto 1:
+Content 1:
 
--   Punto 1
+-   Item 1
 
--   Punto 2
+-   Item 2
 
--   Punto 3
+-   Item 3
 :::
 
 ::: {.column width="50%"}
-Contenuto 2:
+Content 2:
 
--   Punto 1
+-   Item 1
 
--   Punto 2
+-   Item 2
 
--   Punto 3
+-   Item 3
 :::
 :::
 
@@ -177,15 +177,15 @@ Contenuto 2:
 ::::
 ```
 
-## Testo colorato e immagini
+## Colored text and images
 
-Io [amo]{style="color:#ff4da6;"} Quarto!
+I [love]{style="color:#ff4da6;"} Quarto!
 
 ``` markdown
-Io <span style="color:red;">amo</span> Quarto!
+I <span style="color:red;">love</span> Quarto!
 ```
 
-Avete visto varie immagini, ecco come le inserisco:
+Hoe to insert images:
 
 ``` markdown
 ![](figures/magic.png){fig-align="center"}
@@ -193,34 +193,38 @@ Avete visto varie immagini, ecco come le inserisco:
 
 ![](figures/magic.jpeg){fig-align="center"}
 
-## Aggiungere citazioni (pt.1)
+## Adding citations (pt.1)
 
-Questo articolo mi piace molto ed è stato scritto da @scheel2021hypothesis, [@scheel2021hypothesis].
+I liked this article a lot and it was written by @scheel2021hypothesis, [@scheel2021hypothesis].
 
 ``` markdown
-@scheel2021hypothesis per cit. nel testo
-[@scheel2021hypothesis] per cit. tra parentesi
+@scheel2021hypothesis for in-text citation
+[@scheel2021hypothesis] for between brakets citation
 ```
 
-Le references vengono poi in automatico messe per esteso alla fine del fine. Per creare un file .bib, aprire un nuovo file di testo e salvarlo con l'estensione .bib. Importante inserire nello **YAML** la voce:
+References are then automatically listed in full at the end of the document.
 
-`bibliography: "nome del file"`
+To create a `.bib` file, open a new text file and save it with the `.bib` extension.
+
+Remember to include the following entry in the **YAML** header:
+
+`bibliography: "file name"`
 
 `csl: "apa.csl"`
 
-## Aggiungere citazioni (pt.2)
+## Adding citations (pt.2)
 
-Il file csl (Citation Style Language) che trovate in cartella vi permette di formattare correttamente in stile apa le citazioni
+The CSL (Citation Style Language) file provided in the folder allows you to format citations correctly according to APA style.
 
 ```{rmarkdown}
 
 :::{style="font-size: .8em; text-align: left"}
 
-Le references vengono poi in automatico messe per esteso alla fine del fine.
+References are then automatically listed in full at the end of the document.
 
-Per creare un file .bib, aprire un nuovo file di testo e salvarlo con l'estensione .bib
+To create a `.bib` file, open a new text file and save it with the `.bib` extension.
 
-Importante inserire nello YAML la voce `bibliography: "nome del file"`
+Remember to include the following entry in the YAML header: `bibliography: "filename"`
 
 :::
 
@@ -240,12 +244,12 @@ cor_pre <- cor(DATA$anx_pre, DATA$mathquiz, use = "complete.obs")
 cor_pre
 ```
 
-Elenco delle correlazioni:
+Correlations:
 
--   correlazione tra Ansia pre e math quiz -\> $r =$ `r cor_pre`
+-   Correlation between math and anxiety -\> $r =$ `r cor_pre`
 
 ```         
-- correlazione tra Ansia pre e math quiz -> $r =$ `\r cor_pre\`
+- Correlation between math and anxiety -> $r =$ `\r cor_pre\`
 ```
 
 -   `r cor(DATA$anx_pre, DATA$mathquiz, use = "complete.obs")`
@@ -254,7 +258,7 @@ Elenco delle correlazioni:
 - `\r cor(DATA$anx_pre, DATA$mathquiz, use = "complete.obs")`
 ```
 
-## Pannelli (visual)
+## Panels (visual)
 
 ::: panel-tabset
 ### From data (code)
@@ -316,7 +320,7 @@ critical_t2sp(m1 = m1, m2 = m2, sd1 = sd1, sd2 = sd2, n = n)
 ```
 :::
 
-## Pannelli (source) {.scrollable}
+## Panels (source) {.scrollable}
 
 ``` markdown
 ::: panel-tabset
@@ -389,48 +393,48 @@ critical_t2sp(m1 = m1, m2 = m2, sd1 = sd1, sd2 = sd2, n = n)
 :::
 ```
 
-## Esercizio {.smaller}
+## Exercise {.smaller}
 
--   Scaricate il dataset "Sara_dataset.xlsx"
--   Descrivete le variabili con statistiche descrittive
--   Analizzate come meglio credete 2 delle variabili
--   inserire una sezione con due colonne
--   inserire una parola di colore diverso
--   inserire un'immagine
--   inserire delle citazioni tramite il file .bib
--   scrivete un piccolo paragrafo di conclusione in cui riassumete il lavoro fatto
+- Download the "Sara_dataset.xlsx" dataset.
+- Describe the variables using descriptive statistics.
+- Analyse two of the variables in any way you see fit.
+- Insert a two-column section.
+- Include a word in a different color.
+- Insert an image.
+- Add citations using the `.bib` file.
+- Write a short concluding paragraph summarizing the work.
 
-Extra:
+**Extra:**
 
--   richiamare nel testo oggetti dell'environment di r
--   creare un immagine con i dati
--   aggiungere fig-cap
--   aggiungere lable
--   opzionale: sistemare dimensione immagine nel chunk
+- Reference objects from the R environment in the text.
+- Create a figure using the data.
+- Add `fig-cap`.
+- Add `label`.
+- Optional: adjust the image size in the code chunk.
 
-## Sara_dataset Variabili {.smaller}
+## Sara_dataset Variables {.smaller}
 
--   genere dei soggetti (gender: 1 = femmine, 2 = maschi)
--   tipo di laurea triennale conseguita (major: 1 = psicologia, 2 = medicina, 3 = biologia, 4 = sociologia, 5 = economia)
--   condizione sperimentale (cond: 1 = facile, ..., 4 = impossibile)
--   autovalutazione del timore verso la matematica (phobia) su scala 0-10
--   numero corsi di matematica frequentati (prevmath)
--   punteggio ad un pre-test di matematica (mathquiz)
--   punteggio ad un test di statistica (statquiz)
--   auto-misurazione del battito cardiaco in condizioni normali (hr base), prima del test (hr pre) e dopo il test (hr post)
--   punteggi ad un test sull’ansia in condizioni normali (anx base), prima del test (anx pre) e dopo il test (anx post)
+- Participants' gender (`gender`: 1 = female, 2 = male)
+- Type of undergraduate degree obtained (`major`: 1 = psychology, 2 = medicine, 3 = biology, 4 = sociology, 5 = economics)
+- Experimental condition (`cond`: 1 = easy, ..., 4 = impossible)
+- Self-reported fear of mathematics (`phobia`), measured on a 0–10 scale
+- Number of mathematics courses previously attended (`prevmath`)
+- Score on a mathematics pre-test (`mathquiz`)
+- Score on a statistics test (`statquiz`)
+- Self-measured heart rate under normal conditions (`hr base`), before the test (`hr pre`), and after the test (`hr post`)
+- Scores on an anxiety test under normal conditions (`anx base`), before the test (`anx pre`), and after the test (`anx post`)
 
 # CSS (extra)
 
-## Cos'è un file CSS?
+## What is a CSS file?
 
--   CSS (Cascading Style Sheets) è un linguaggio usato la formattazione di un documento scritto in HTML (utilizzabile anche per revealjs).
+- CSS (Cascading Style Sheets) is a language used to format documents written in HTML (also applicable to Reveal.js presentations).
 
--   I file CSS hanno estensione .css e contengono regole di stile applicabili agli elementi HTML.
+- CSS files have the `.css` extension and contain style rules that can be applied to HTML elements.
 
--   Permette di separare il contenuto dalla presentazione dalle parti di formattazione, migliorando la manutenibilità del codice.
+- It separates content from presentation and formatting, improving code maintainability.
 
-Come inserirlo nel file quarto:
+How to include it in a Quarto file:
 
 ```         
 format:
@@ -438,9 +442,9 @@ format:
     css: stile.css
 ```
 
-## Esempio illustrativo
+## Illustrative example
 
-Il file .css è come un foglio di testo dove inserire i parametri di formattazione del vostro file html. Un brevissimo esempio:
+A `.css` file is like a text document where you define the formatting settings for your HTML file. Here's a very brief example:
 
 ```         
 body {
@@ -453,7 +457,7 @@ h1 {
 }
 ```
 
-## CSS direttamente in Quarto
+## CSS inside Quarto
 
 ![](figures/css.png)
 
