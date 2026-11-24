@@ -44,7 +44,7 @@ execute:
 editor: source
 ---
 
-## Iniziamo
+## Let's go
 
 ```{r}
 #| echo: false
@@ -55,18 +55,19 @@ rm(list=ls())
 ```
 
 
--   per la presentazione utilizzeremo revealjs in Quarto
--   massima flessibilità
--   slides dinamiche
--   integrazione testo e codice e/o grafici
--   possibilità di avere pannelli scorrevoli, colonne, più pannelli in una slide
+-   For presentations we will use revealjs in Quarto
+-   maximum flexibility
+-   dynamic slydes
+-   text and code/graphs integration
+-   possibility to have scrollable pannels and more columns in a slide
 
-## Getting started (YAML) 
+
+## Getting started (YAML) {.unlisted}
 
 ``` yaml
 ---
-title: "Report analisi"
-author: "Nome Cognome"
+title: "Analysis Report"
+author: "Name Last Name"
 format: revealjs
 bibliography: bibliography.bib
 csl: apa.csl
@@ -81,66 +82,75 @@ slide-number: c/t
 
 ## Getting started (YAML) {.smaller}
 
-Come per l'html, potete specificare altri parametri nello YAML:
+As for html, you can specify parameters in YAML:
 
 . . .
 
 -   toc,
 -   embed-resources,
--   incremental (true or false) per avere punti dell'elenco puntato che compaiono uno per volta)
+-   incremental (true or false) to have lists showing up one by one
 
 . . .
 
--   slide-number (c/t per current slide / totale, true e basta mette il numero della singola slide)
+-   slide-number (c/t for current slide / total, true puts the number of the single slide)
 -   code-fold: true
--   [Più opzioni](https://quarto.org/docs/reference/formats/presentations/revealjs.html)
+-   [More options](https://quarto.org/docs/reference/formats/presentations/revealjs.html)
 
-per mettere una pausa tra due parti di testo e farle apparire in differita: `. . .`
+to put a pause between two parts of text: `. . .`
 
-## Cosa si può aggiungere? {transition="convex"}
+## What can you add? {transition="convex"}
 
-Volessi mettere una nota^[Una nota numerata che finisce in fondo]
+If I want to put a note^[A numbered note that ends up at the bottom]
 
-Si va così: `^[Una nota numerata che finisce in fondo]` si mette dove va il numeretto nel testo
+In this way: `^[A numbered note that ends up at the bottom]` you put it where you want the tiny number in the text to be
 
 ::: {.incremental}
--   {.smaller} dopo il titolo per rimpicciolire contenuto di una slide
--   {.scrollable} dopo il titolo per rendere la slide scorribile
--   {.unlisted} dopo il titolo per non inserire nel toc una slide
+-   {.smaller} after the title to make the text of the slide smaller
+-   {.scrollable} after the title to make the slide scrollable
+-   {.unlisted} after the title to remove it from the table of content
 :::
 
 ## {.unlisted}
 
--   footer (nota a pie di pagina in tutte le slide se nello YAML, o nelle singole slides)
--   e molto ancora
+-   footer (if put in the YAML goes in all slides, or in a single slide)
+-   and much more
+
+
 
 :::{.footer}
 
-Qui metto qualcosa come footer
+Here I put something as a footer
 
 :::
+
+
 
 ```
 :::{.footer}
 
-Qui metto qualcosa come footer
+Here I put something as a footer
 
 :::
 ```
+
 
 ::: aside
 
-Qui metto qualcosa come nota
+Here I put something as a note
 
 :::
+
+
 
 ```
 ::: aside
 
-Qui metto qualcosa come nota
+Here I put something as a note
 
 :::
 ```
+
+
 
 ```
 ::: {.notes}
@@ -151,38 +161,48 @@ Speaker notes go here.
 ## {.unlisted}
 
 ::: {style="text-align: center;"}
-io sono centrato
+I am centered
 :::
+
+. . .
 
 ```
 ::: {style="text-align: center;"}
-io sono centrato
+I am centered
 :::
 ```
+
+. . .
 
 ::: {style="text-align: center; font-size: 2em;"}
-io sono più grande
+I am bigger
 :::
+
+. . .
 
 ```
 ::: {style="text-align: center; font-size: 2em;"}
-io sono più grande
+I am bigger
 :::
 ```
 
+. . .
+
 ::: {style="text-align: center; font-size: 2em; color: pink;"}
-io sono più grande e rosa
+I am bigger and pink
 :::
+
+. . .
 
 ```
 ::: {style="text-align: center; font-size: 2em; color: pink;"}
-io sono più grande e rosa
+I am bigger and pink
 :::
 ```
 
 ## Themes {.smaller transition="convex"}
 
-Da inserire nello YAML:
+To put in the YAML:
 
 :::{style="color:purple;"}
 - beige
@@ -198,7 +218,7 @@ Da inserire nello YAML:
 - solarized
 :::
 
-## Diversi tipi di transizione
+## Different types of transition
 
 - transition="convex"
 
@@ -210,9 +230,9 @@ Da inserire nello YAML:
 
 - transition="zoom"
 
-Vanno messi dopo il titolo della slide! Per esempio \#\# Il mio titolo {.smaller}
+You have to put them after the title of the slide! For example \#\# My title {.smaller}
 
-## Evidenziare righe di codice {.smaller}
+## Highlight rows of code {.smaller}
 
 ```{.r code-line-numbers="|1|9"}
 x <- rnorm(30,10,2)
@@ -227,14 +247,14 @@ plot(x,z)
 ```
 
 
-`code-line-numbers="7,9"` per evidenziare solo 7 e 9
+`code-line-numbers="7,9"` to highlight only 7 and 9
 
-`code-line-numbers="7|9"` per evidenziare prima 7 e poi 9
+`code-line-numbers="7|9"` to highlight first 7 and after 9
 
-`code-line-numbers="|7|9"` per avere prima tutto, poi 7 e poi 9
+`code-line-numbers="|7|9"` to have everything first, then 7 and then 9
 
 
-## Evidenziare righe di codice {.unlisted}
+## Highlight rows of code {.unlisted}
 :::{.fragment .fade-in-then-out}
 ![](figures/high.png)
 :::
@@ -243,43 +263,59 @@ plot(x,z)
 
 ```{r}
 #| echo: true
+#| code-fold: false
 #| output-location: fragment
-
 
 x <- rnorm(30,10,2)
 y <- x + rnorm(30,0,1)
 z <- y*.5 + rnorm(30,0,1)
-cor(x,y)
-cor(y,z)
-cor(x,z)
 plot(x,y)
-plot(y,z)
-plot(x,z)
 ```
 
 ## Output display {.unlisted}
 
-E' possibile far vedere l'output del codice in diversi modi usando dopo #| output-location :
+```{r}
+#| echo: true
+#| code-fold: false
+#| output-location: column-fragment
 
-- fragment (visibile dopo che si va avanti con la slide cliccando)
+plot(y,z)
+```
 
-- slide (in una nuova slide)
+## Output display  {.unlisted}
 
-- column (in colonna accanto al codice)
+```{r}
+#| echo: true
+#| code-fold: false
+#| output-location: slide
 
-- column-fragment (in colonna accanto al codice non appena si clicca per andare avanti)
+plot(x,z)
+```
 
-## Colorare singola slide {background-color="#f984ad"}
 
-Basta aggiungere dopo il titolo della slide {background-color="#f984ad"}
+## Output display {.unlisted}
 
-## Posizione e dimensioni immagine {.smaller}
+It is possible to show output of code in different ways using #| output-location :
+
+- fragment (visible after clicking to go on to the next slide)
+
+- slide (in a new slide)
+
+- column (in a column besides the code)
+
+- column-fragment (in a column besides the code after you click to move forward)
+
+## Coloring a single slide {background-color="#f984ad"}
+
+You need to add after the slide's title {background-color="#f984ad"}
+
+## Position and image size {.smaller}
 
 `![](figures/letsgo.jpeg){.absolute bottom=0 right=50 width="300" height="300"}`
 
 ![](figures/letsgo.jpeg){.absolute bottom=0 right=50 width="250" height="150"}
 
-## Animazione {auto-animate="true"}
+## Animation {auto-animate="true"}
 
 ```r
 
@@ -290,7 +326,7 @@ z <- y*.5 + rnorm(30,0,1)
 ```
 
 
-## Animazione {.unlisted auto-animate="true"} 
+## Animation {.unlisted auto-animate="true"} 
 
 ```r
 
@@ -306,55 +342,55 @@ plot(y,z)
 plot(x,z)
 ```
 
-{auto-animate="true"} dopo il titolo
+{auto-animate="true"} after the title
 
-## Autoanimazione 2 {.unlisted auto-animate="true"}
+## Auto-animation 2 {.unlisted auto-animate="true"}
 
-Questo testo è qui ma si sposterà
+This is here but it will move
 
-## Autoanimazione 2 {.unlisted auto-animate="true"} 
-
-\
-
-Per lasciare il posto a questo testo
+## Auto-animation 2 {.unlisted auto-animate="true"} 
 
 \
 
-Questo testo è qui ma si sposterà
+To leave space for this text
+
+\
+
+This is here but it will move
 
 ## {.unlisted}
 
-Per inserire altri tipi di animazione o avere più informazioni su impostazioni avanzate revealjs:
+To have more info on auto-animation or advanced revealjs features:
 
 \
 
 ::: {style="text-align: center;"}
-[link al sito](https://quarto.org/docs/presentations/revealjs/advanced.html){style="color:purple;"}
+[link to the website](https://quarto.org/docs/presentations/revealjs/advanced.html){style="color:purple;"}
 :::
 
-## Esercizio {.smaller}
+## Exercise {.smaller}
 
 :::: {.columns}
 
 ::: {.column width="60%"}
 
-**Fare delle slide con i seguenti elementi:**
+**Create slides with the following elements:**
 
--   non usare il tema di default
+-   do not use the defoult theme
 
--   inserire numerazione delle slides
+-   insert slides numbers
 
--   transizioni tra una slide e l'altra (più di un tipo)
+-   use tralsitions between slides (more than one type)
 
--   inserire indice (toc) e cambiargli il nome
+-   insert table of content (toc) and change it's name
 
--   rimuovere una delle slides dal toc
+-   remove a slide from toc
 
--   fare in modo che il file sia autonomo (embed-resources nello YAML)
+-   make sure that the file is self-contained (embed-resources in YAML)
 
--   inserire nota a piè di pagina
+-   insert a foot note
 
--   elenchi puntati incrementali
+-   incremental bullet point
 
 :::
 
@@ -362,13 +398,13 @@ Per inserire altri tipi di animazione o avere più informazioni su impostazioni 
 
 **Extra:**
 
--   modificare grandezza e colore di alcune frasi
+-   change color and size of some phrases
 
--   far vedere del codice nelle slides e evidenziare solo alcune righe
+-   show code in a slide and highlight only some lines
 
--   inserimento di almeno un'immagine che compare con'un animazione
+-   insert an image that appears with an animation
 
--   inserire una auto-animazione
+-   insert an auto-animation
 
 :::
 

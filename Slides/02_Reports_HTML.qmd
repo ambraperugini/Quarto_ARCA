@@ -185,7 +185,7 @@ I [love]{style="color:#ff4da6;"} Quarto!
 I <span style="color:red;">love</span> Quarto!
 ```
 
-Hoe to insert images:
+How to insert images:
 
 ``` markdown
 ![](figures/magic.png){fig-align="center"}

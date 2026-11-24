@@ -35,15 +35,15 @@ execute:
 editor: source
 ---
 
-## Iniziamo
 
-- per la scrittura della tesi utilizzeremo Quarto book
-- possibilità di creare indice cliccabile
-- integrazione testo e codice e/o grafici
-- riproducibilità e semplicità di modifica delle analisi
-- possibilità di cross-reference di capitoli, immagini, equazioni ecc.
+## Let's start
 
-## Tipi di output
+
+For the thesis we will use Quarto book
+
+\
+
+**Types of output**:
 
 - HTML
 - PDF
@@ -55,9 +55,9 @@ editor: source
 
 ::: {style="font-size: 0.6em;"}
 
-1. Creare un progetto quarto book da dentro RStudio.
+1. Create a quarto book project from inside RStudio.
 
-2. Inserire nel file _quarto.yml:
+2. Put in the file _quarto.yml:
 
 :::
 
@@ -66,9 +66,8 @@ project:
   type: book
 
 book:
-  title: "La mia bellissima tesi"
-  author: "Nome Bellissimo"
-  date: "4/3/2025"
+  title: "My beautiful thesis"
+  author: "Beautiful name"
   chapters:
     - index.qmd
     - intro.qmd
@@ -82,16 +81,16 @@ format:
     documentclass: book
     papersize: a4
     fontsize: 12pt
-    margin-left: 1.5in   # Adjust margins for binding
+    margin-left: 1.5in   
     margin-right: 1in
-    toc: true            # Table of Contents
+    toc: true            
     number-sections: true
     colorlinks: true    
     fontfamily: times
 
 
 execute:
-  cache: true # Se avete modelli pesanti da girare
+  cache: true # If you have heavy computational models
 
 ```
 
@@ -99,7 +98,7 @@ execute:
 
 ::: {style="font-size: 0.8em;"}
 
-Per ogni capitolo si può fare una cartella dentro la cartella del progetto richiamando nel file _quarto.yml la directory giusta e si può aggiungere anche l'appendice o aggiungere footer ad ogni pagina:
+For each chapter you can put a folder inside the folder of the project and call it in the  _quarto.yml with the right working directory.
 
 :::
 
@@ -111,8 +110,6 @@ book:
   title: "La mia bellissima tesi"
   author: "Nome Bellissimo"
   date: `r Sys.Date()`"
-  page-footer: "Copyright 2025, Tesista Dell'Anno"
-    border: false
   chapters:
     - index.qmd
     - intro/intro.qmd
@@ -128,7 +125,11 @@ book:
 
 \
 
-Quarto book creates authomatically the file references.qmd con dentro:
+Quarto book creates automatically the file references.qmd
+
+\
+
+But you can put it where you want:
 
 \
 
@@ -141,32 +142,28 @@ Quarto book creates authomatically the file references.qmd con dentro:
 
 
 
-\
-
-Ma lo potete mettere dove volete se preferite.
-
 ## Cross-ref {.scrollable}
 
-Per capitoli e sezioni:
+Chapters and Sections:
 
 ```{.bash}
 # Introduction {#sec-introduction}
 
-Vedi @sec-introduction per maggiori informazioni.
+See @sec-introduction for more information.
 
 ```
 
-Per immagini:
+Images:
 
 ```{.bash}
 
 ![](fig.png){#fig-bho}
 
-Come visto in @fig-bho
+as seen in @fig-bho
 
 ```
 
-O tabelle:
+Tables:
 
 ```{.bash}
 | Col1 | Col2 | Col3 |
@@ -175,12 +172,12 @@ O tabelle:
 | E    | F    | G    |
 | A    | G    | G    |
 
-: descrizione tabella {#tbl-lettere}
+: table's description {#tbl-lettere}
 
-Vedi @tbl-lettere.
+See @tbl-lettere.
 ```
 
-Oppure:
+Or:
 
 ```{.bash}
 ::: {#tbl-lettere}
@@ -191,15 +188,15 @@ Oppure:
 | E    | F    | G    |
 | A    | G    | G    |
 
-Descrizione tabella
+Table's description
 
 :::
 
-Vedi @tbl-lettere.
+See @tbl-lettere.
 
 ```
 
-Oppure per tabelle create nei chunk:
+And for tables from output:
 
 ```{.bash}
 #| label: tbl-iris
@@ -210,9 +207,9 @@ kable(head(iris))
 ```
 
 
-## Per concludere
+## To conclude
 
-Iniziate ad impostare il vostro progetto di tesi e alla fine se avete tempo provate qualche cross-reference.
+Start setting up your quarto book project and if you have some time left try experimenting with cross-referencing.
 
 ![](figures/happydog.gif){fig-align="center"}
 
