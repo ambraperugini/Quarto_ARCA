@@ -17,6 +17,7 @@ format:
     code-summary: "Codice"
     code-overflow: wrap
     toc: true 
+    toc-title: "Content"
     bibliography: bibliography.bib
     csl: apa.csl
     include-in-header:
@@ -44,6 +45,7 @@ execute:
 editor: source
 ---
 
+
 ## Let's go
 
 ```{r}
@@ -54,13 +56,11 @@ rm(list=ls())
 
 ```
 
-
--   For presentations we will use revealjs in Quarto
--   maximum flexibility
--   dynamic slydes
--   text and code/graphs integration
--   possibility to have scrollable pannels and more columns in a slide
-
+- For presentations we will use revealjs in Quarto
+- maximum flexibility
+- dynamic slydes
+- text and code/graphs integration
+- possibility to have scrollable pannels and more columns in a slide
 
 ## Getting started (YAML) {.unlisted}
 
@@ -86,46 +86,42 @@ As for html, you can specify parameters in YAML:
 
 . . .
 
--   toc,
--   embed-resources,
--   incremental (true or false) to have lists showing up one by one
+- toc,
+- embed-resources,
+- incremental (true or false) to have lists showing up one by one
 
 . . .
 
--   slide-number (c/t for current slide / total, true puts the number of the single slide)
--   code-fold: true
--   [More options](https://quarto.org/docs/reference/formats/presentations/revealjs.html)
+- slide-number (c/t for current slide / total, true puts the number of the single slide)
+- code-fold: true
+- [More options](https://quarto.org/docs/reference/formats/presentations/revealjs.html)
 
 to put a pause between two parts of text: `. . .`
 
 ## What can you add? {transition="convex"}
 
-If I want to put a note^[A numbered note that ends up at the bottom]
+If I want to put a note[^1]
+
+[^1]: A numbered note that ends up at the bottom
 
 In this way: `^[A numbered note that ends up at the bottom]` you put it where you want the tiny number in the text to be
 
-::: {.incremental}
--   {.smaller} after the title to make the text of the slide smaller
--   {.scrollable} after the title to make the slide scrollable
--   {.unlisted} after the title to remove it from the table of content
+::: incremental
+- {.smaller} after the title to make the text of the slide smaller
+- {.scrollable} after the title to make the slide scrollable
+- {.unlisted} after the title to remove it from the table of content
 :::
 
-## {.unlisted}
+##  {.unlisted}
 
--   footer (if put in the YAML goes in all slides, or in a single slide)
--   and much more
+- footer (if put in the YAML goes in all slides, or in a single slide)
+- and much more
 
-
-
-:::{.footer}
-
+::: footer
 Here I put something as a footer
-
 :::
 
-
-
-```
+```         
 :::{.footer}
 
 Here I put something as a footer
@@ -133,32 +129,25 @@ Here I put something as a footer
 :::
 ```
 
+::: aside
+Here I put something as a note
+:::
 
+```         
 ::: aside
 
 Here I put something as a note
 
 :::
-
-
-
-```
-::: aside
-
-Here I put something as a note
-
-:::
 ```
 
-
-
-```
+```         
 ::: {.notes}
 Speaker notes go here.
 :::
 ```
 
-## {.unlisted}
+##  {.unlisted}
 
 ::: {style="text-align: center;"}
 I am centered
@@ -166,7 +155,7 @@ I am centered
 
 . . .
 
-```
+```         
 ::: {style="text-align: center;"}
 I am centered
 :::
@@ -180,7 +169,7 @@ I am bigger
 
 . . .
 
-```
+```         
 ::: {style="text-align: center; font-size: 2em;"}
 I am bigger
 :::
@@ -194,7 +183,7 @@ I am bigger and pink
 
 . . .
 
-```
+```         
 ::: {style="text-align: center; font-size: 2em; color: pink;"}
 I am bigger and pink
 :::
@@ -204,7 +193,7 @@ I am bigger and pink
 
 To put in the YAML:
 
-:::{style="color:purple;"}
+::: {style="color:purple;"}
 - beige
 - blood
 - dark
@@ -230,11 +219,11 @@ To put in the YAML:
 
 - transition="zoom"
 
-You have to put them after the title of the slide! For example \#\# My title {.smaller}
+You have to put them after the title of the slide! For example \## My title {.smaller}
 
 ## Highlight rows of code {.smaller}
 
-```{.r code-line-numbers="|1|9"}
+``` {.r code-line-numbers="|1|9"}
 x <- rnorm(30,10,2)
 y <- x + rnorm(30,0,1)
 z <- y*.5 + rnorm(30,0,1)
@@ -246,16 +235,15 @@ plot(y,z)
 plot(x,z)
 ```
 
-
 `code-line-numbers="7,9"` to highlight only 7 and 9
 
 `code-line-numbers="7|9"` to highlight first 7 and after 9
 
 `code-line-numbers="|7|9"` to have everything first, then 7 and then 9
 
-
 ## Highlight rows of code {.unlisted}
-:::{.fragment .fade-in-then-out}
+
+::: {.fragment .fade-in-then-out}
 ![](figures/high.png)
 :::
 
@@ -282,7 +270,7 @@ plot(x,y)
 plot(y,z)
 ```
 
-## Output display  {.unlisted}
+## Output display {.unlisted}
 
 ```{r}
 #| echo: true
@@ -292,10 +280,9 @@ plot(y,z)
 plot(x,z)
 ```
 
-
 ## Output display {.unlisted}
 
-It is possible to show output of code in different ways using #| output-location :
+It is possible to show output of code in different ways using #\| output-location :
 
 - fragment (visible after clicking to go on to the next slide)
 
@@ -313,22 +300,20 @@ You need to add after the slide's title {background-color="#f984ad"}
 
 `![](figures/letsgo.jpeg){.absolute bottom=0 right=50 width="300" height="300"}`
 
-![](figures/letsgo.jpeg){.absolute bottom=0 right=50 width="250" height="150"}
+![](figures/letsgo.jpeg){.absolute bottom="0" right="50" width="250" height="150"}
 
 ## Animation {auto-animate="true"}
 
-```r
+``` r
 
 x <- rnorm(30,10,2)
 y <- x + rnorm(30,0,1)
 z <- y*.5 + rnorm(30,0,1)
-
 ```
 
+## Animation {.unlisted auto-animate="true"}
 
-## Animation {.unlisted auto-animate="true"} 
-
-```r
+``` r
 
 x <- rnorm(30,10,2)
 y <- x + rnorm(30,0,1)
@@ -348,7 +333,7 @@ plot(x,z)
 
 This is here but it will move
 
-## Auto-animation 2 {.unlisted auto-animate="true"} 
+## Auto-animation 2 {.unlisted auto-animate="true"}
 
 \
 
@@ -358,7 +343,7 @@ To leave space for this text
 
 This is here but it will move
 
-## {.unlisted}
+##  {.unlisted}
 
 To have more info on auto-animation or advanced revealjs features:
 
@@ -370,48 +355,36 @@ To have more info on auto-animation or advanced revealjs features:
 
 ## Exercise {.smaller}
 
-:::: {.columns}
-
+::::: columns
 ::: {.column width="60%"}
-
 **Create slides with the following elements:**
 
--   do not use the defoult theme
+- do not use the defoult theme
 
--   insert slides numbers
+- insert slides numbers
 
--   use tralsitions between slides (more than one type)
+- use tralsitions between slides (more than one type)
 
--   insert table of content (toc) and change it's name
+- insert table of content (toc) and change it's name
 
--   remove a slide from toc
+- remove a slide from toc
 
--   make sure that the file is self-contained (embed-resources in YAML)
+- make sure that the file is self-contained (embed-resources in YAML)
 
--   insert a foot note
+- insert a foot note
 
--   incremental bullet point
-
+- incremental bullet point
 :::
 
 ::: {.column width="40%"}
-
 **Extra:**
 
--   change color and size of some phrases
+- change color and size of some phrases
 
--   show code in a slide and highlight only some lines
+- show code in a slide and highlight only some lines
 
--   insert an image that appears with an animation
+- insert an image that appears with an animation
 
--   insert an auto-animation
-
+- insert an auto-animation
 :::
-
-::::
-
-
-
-
-
-
+:::::
