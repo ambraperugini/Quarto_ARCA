@@ -54,7 +54,7 @@ editor: source
 
 - [02 - Reports in HTML](Slides/02_Reports_HTML.html)
 
-- [03 - Presentations](Slides/03_Presentions.html)
+- [03 - Presentations](Slides/03_Presentations.html)
 
 - [04 - PDF](Slides/04_PDF.html)
 
